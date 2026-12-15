@@ -1,0 +1,17 @@
+name: Demo YML
+
+on:
+  workflow_dispatch:
+    inputs:
+      demo_name:
+        type: string
+        default: "hello"
+      
+  
+jobs:
+   demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Step 1
+        run: echo "${{inputs.demo_name}}"
+  
