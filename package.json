@@ -1,1 +1,7 @@
-npm install lodash@4.17.20
+{
+  "name": "github-demo",
+  "version": "1.0.0",
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
